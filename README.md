@@ -23,7 +23,12 @@ The project explores how drone technology and AI-assisted solutions could suppor
 ## Project Materials
 
 - Website: [Vanguard Defence Systems](https://vanguard-defence-systems.vercel.app)
-- Promotional poster and video: Available in this repository.
+
 
 ## Project Poster
 ![Vanguard Defence Systems Poster](<drone poster .webp>)
+
+
+### Promotional Video
+
+[Watch the Vanguard Defence Systems Promotional Video](<vanguard defence video .mp4>)
