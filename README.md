@@ -27,4 +27,4 @@ The project explores how drone technology and AI-assisted solutions could suppor
 
 ### Project Poster
 
-![Vanguard Defence Systems Poster](drone-poster.png)
+![Vanguard Defence Systems Poster](drone%20poster.webp)
