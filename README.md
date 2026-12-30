@@ -32,3 +32,11 @@ The project explores how drone technology and AI-assisted solutions could suppor
 ### Promotional Video
 
 [Watch the Vanguard Defence Systems Promotional Video](<vanguard defence video .mp4>)
+
+## Programme Details
+
+
+**START Program – Part 1**  
+Entrepreneurship and Leadership Workshop  
+Excel Foundation  
+27–28 November 2026 | Bengaluru
